@@ -1,0 +1,413 @@
+/* General Styling */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f1f8;
+color: #333;
+line-height: 1.6;
+}
+
+/* Header */
+header {
+background-color: #563d7c;
+color: white;
+text-align: center;
+padding: 30px 15px;
+}
+
+header h1 {
+font-size: 30px;
+margin-bottom: 20px;
+}
+
+/* Navigation */
+nav {
+margin-top: 15px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-size: 16px;
+font-weight: bold;
+display: inline-block;
+}
+
+nav a:hover {
+color: #ffd6f0;
+text-decoration: underline;
+}
+
+/* Introduction Section */
+section {
+background-color: white;
+max-width: 850px;
+margin: 50px auto;
+padding: 40px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+text-align: center;
+}
+
+section h2 {
+color: #563d7c;
+font-size: 26px;
+margin-bottom: 20px;
+}
+
+section p {
+font-size: 17px;
+margin: 12px 0;
+}
+
+/* Footer */
+footer {
+background-color: #563d7c;
+color: white;
+text-align: center;
+padding: 18px;
+margin-top: 60px;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 600px) {
+
+header h1 {
+    font-size: 23px;
+}
+
+nav a {
+    display: block;
+    margin: 12px 0;
+}
+
+section {
+    margin: 25px 15px;
+    padding: 25px 15px;
+}
+
+section h2 {
+    font-size: 22px;
+}
+
+section p {
+    font-size: 15px;
+}
+
+}
+/* Hobbies Page Styling */
+
+section h3 {
+color: #563d7c;
+font-size: 21px;
+margin-top: 25px;
+margin-bottom: 15px;
+}
+
+section ol,
+section ul {
+max-width: 500px;
+margin: 15px auto;
+padding: 20px 40px;
+background-color: #f4f1f8;
+border-radius: 10px;
+text-align: left;
+}
+
+section li {
+padding: 8px;
+font-size: 17px;
+}
+
+section li:hover {
+color: #563d7c;
+background-color: #e8ddf5;
+border-radius: 5px;
+}
+
+/* Hobbies Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+
+section ol,
+section ul {
+    padding: 15px 30px;
+}
+
+section li {
+    font-size: 15px;
+}
+
+section h3 {
+    font-size: 19px;
+}
+
+}
+/* Media Page Styling */
+
+.media-section {
+max-width: 1100px;
+margin: 40px auto;
+padding: 30px;
+}
+
+.media-section h2 {
+color: #563d7c;
+text-align: center;
+margin: 30px 0 20px;
+}
+
+.media-container {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 25px;
+margin-bottom: 40px;
+}
+
+.media-card {
+background-color: #f4f1f8;
+padding: 20px;
+width: 280px;
+border-radius: 10px;
+text-align: center;
+box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.media-card h3 {
+color: #563d7c;
+margin-bottom: 12px;
+}
+
+.media-card p {
+font-size: 16px;
+}
+
+.media-card img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+border-radius: 8px;
+}
+
+/* YouTube Videos */
+
+.video-container {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
+}
+
+.video-card {
+background-color: #f4f1f8;
+padding: 15px;
+border-radius: 10px;
+text-align: center;
+}
+
+.video-card h3 {
+color: #563d7c;
+margin-bottom: 12px;
+}
+
+.video-card iframe {
+width: 100%;
+height: 220px;
+border: none;
+border-radius: 8px;
+}
+
+/* Hover Effect */
+
+.media-card:hover,
+.video-card:hover {
+transform: translateY(-5px);
+transition: 0.3s;
+box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+
+.media-section {
+    padding: 15px;
+    margin: 20px auto;
+}
+
+.media-container {
+    flex-direction: column;
+    align-items: center;
+}
+
+.media-card {
+    width: 100%;
+}
+
+.video-container {
+    grid-template-columns: 1fr;
+}
+
+.video-card iframe {
+    height: 200px;
+}
+
+}
+/* Contact Page Styling */
+
+.contact-container {
+max-width: 1000px;
+margin: 40px auto;
+padding: 20px;
+}
+
+.contact-info,
+.contact-form,
+.friends-section,
+.google-form,
+.map-section {
+background-color: white;
+padding: 25px;
+margin-bottom: 30px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-container h2 {
+color: #563d7c;
+text-align: center;
+margin-bottom: 20px;
+}
+
+.contact-info p {
+margin: 12px 0;
+font-size: 16px;
+}
+
+/* Friends Table */
+
+.friends-table {
+width: 100%;
+border-collapse: collapse;
+}
+
+.friends-table th,
+.friends-table td {
+border: 1px solid #ccc;
+padding: 14px;
+text-align: center;
+}
+
+.friends-table th {
+background-color: #563d7c;
+color: white;
+}
+
+.friends-table tr:hover {
+background-color: #e8ddf5;
+}
+
+/* Contact Form */
+
+.contact-form form {
+display: flex;
+flex-direction: column;
+}
+
+.contact-form label {
+margin: 10px 0 5px;
+font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 6px;
+font-size: 15px;
+}
+
+.contact-form button {
+margin-top: 18px;
+padding: 12px;
+background-color: #563d7c;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.contact-form button:hover {
+background-color: #392653;
+}
+
+/* Google Form */
+
+.google-form iframe {
+width: 100%;
+border: none;
+border-radius: 8px;
+}
+
+/* Google Map */
+
+.map-section iframe {
+width: 100%;
+border: none;
+border-radius: 8px;
+}
+
+.map-section p {
+text-align: center;
+margin-bottom: 20px;
+}
+
+.map-section a {
+color: #563d7c;
+font-weight: bold;
+text-decoration: none;
+}
+
+.map-section a:hover {
+text-decoration: underline;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+
+.contact-container {
+    padding: 12px;
+}
+
+.contact-info,
+.contact-form,
+.friends-section,
+.google-form,
+.map-section {
+    padding: 15px;
+}
+
+.friends-table th,
+.friends-table td {
+    padding: 8px 4px;
+    font-size: 13px;
+}
+
+.google-form iframe {
+    height: 650px;
+}
+
+.map-section iframe {
+    height: 300px;
+}
+
+}
